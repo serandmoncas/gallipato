@@ -1,0 +1,18 @@
+# Estado — Gallipato
+
+> Se actualiza al final de cada sesión. Los pasos **[Sergio]** y **[Jorge]** solo los marcan ellos.
+> Tareas en [`docs/backlog.md`](docs/backlog.md); traspasos en [`docs/bitacora.md`](docs/bitacora.md).
+
+## Hecho
+
+- 6 dic 2026 — Spec y plan aprobados por Sergio. Repo creado con el Método IA (contenido).
+
+## Lo que aún no se sabe
+
+- Si existe un video con licencia libre del mecanismo de defensa.
+- Qué fuentes primarias del mecanismo son de acceso abierto.
+- Usuario de GitHub de Jorge.
+
+## Siguiente
+
+Ver el primer pendiente abierto del backlog.

@@ -1,0 +1,8 @@
+medios/videos/*
+!medios/videos/.gitkeep
+.venv/
+__pycache__/
+.pytest_cache/
+pagina/
+.superpowers/
+.DS_Store
