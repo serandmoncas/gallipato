@@ -10,8 +10,9 @@
 
 - [ ] **GP-001** `[agente-sergio]` Montar el repo (Método IA, `AGENTS.md`, `verificar.py`),
   publicarlo en GitHub e invitar a un colaborador como colaborador.
-- [ ] **GP-002** `[Sergio]` Crear la carpeta de Google Drive "Gallipato — videos", compartirla
-  con un colaborador y pegar el enlace en `docs/licencias.md`.
+- [ ] **GP-002** `[Sergio]` Crear la carpeta de Google Drive "Gallipato — medios", compartirla
+  con un colaborador y pegar el enlace en `docs/licencias.md`. Creada el 6 dic con 4 subcarpetas y enlazada;
+  **falta compartirla con un colaborador** (como Editor) cuando tengamos su correo.
 - [ ] **GP-003** `[agente-sergio]` Hechos del **mecanismo de defensa** con sus fuentes (≥5):
   rotación de costillas, perforación de la piel, secreción tóxica, toxinas de la piel (qué son,
   qué tan tóxicas y para quién), cicatrización.
