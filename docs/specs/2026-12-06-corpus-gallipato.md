@@ -1,14 +1,14 @@
 # Diseño — Corpus de divulgación del gallipato (v1)
 
 - **Fecha:** 2026-12-06
-- **Autores:** Sergio Monsalve y Jorge Johnson (colaboración); redactado con Claude
+- **Autores:** Sergio Monsalve y JJ (colaboración); redactado con Claude
 - **Tamaño:** L (proyecto nuevo, colaborativo)
 - **Estado:** borrador para aprobación de Sergio
-- **Colaborador:** Jorge trabaja con Claude Code; empiezan el 2026-12-06
+- **Colaborador:** JJ trabaja con Claude Code; empiezan el 2026-12-06
 
 ## 1. Intención y porqué
 
-Sergio y Jorge conocieron al gallipato (*Pleurodeles waltl*) por un reel de Instagram. Lo que
+Sergio y JJ conocieron al gallipato (*Pleurodeles waltl*) por un reel de Instagram. Lo que
 los enganchó fue su defensa: el animal rota las costillas y las saca por la piel, cargadas de
 secreción tóxica. Quieren divulgarlo a un **público general curioso** en sus blogs, canales de
 YouTube y redes.
@@ -31,7 +31,7 @@ matices frente a lo que circula en redes.
    confianza y quién la verificó.
 2. **Registro de medios:** cada foto o video con autor, licencia, enlace de origen, atribución
    lista para copiar y para qué usos sirve.
-3. **Colaboración entre agentes:** instrucciones para que los agentes de Sergio y los de Jorge
+3. **Colaboración entre agentes:** instrucciones para que los agentes de Sergio y los de JJ
    trabajen sobre el mismo repo sin pisarse y verificándose entre sí.
 4. **Página de revisión:** una vista legible del corpus (artifact) para que los humanos revisen
    sin abrir git.
@@ -60,7 +60,7 @@ matices frente a lo que circula en redes.
 - Sigue el **Método IA** (`~/Code/metodo-ia/METODO.md`), **variante contenido** (C1–C8): nota
   atómica con título-proposición, madurez como metadato, divulgación del rol de la IA.
 - Repo **privado** en GitHub bajo `serandmoncas/gallipato`, remoto vía alias SSH
-  `github-serandmoncas`. Jorge entra como colaborador.
+  `github-serandmoncas`. JJ entra como colaborador.
 - Registrar el proyecto en la cartera de la bóveda (lo hace la skill `aplicar-metodo`).
 - Lo irreversible (merge a `main`, publicar, enviar correos) lo aprueba un humano.
 
@@ -68,11 +68,11 @@ matices frente a lo que circula en redes.
 
 | Enfoque | Ventaja | Costo | Decisión |
 |---|---|---|---|
-| **A. Proyecto propio `~/Code/gallipato` con Método IA** | Trazabilidad de fuentes y licencias; productos leen de una sola fuente; historial por iteración | Algo de estructura inicial; Jorge necesita acceso al repo | **Elegido por Sergio** |
+| **A. Proyecto propio `~/Code/gallipato` con Método IA** | Trazabilidad de fuentes y licencias; productos leen de una sola fuente; historial por iteración | Algo de estructura inicial; JJ necesita acceso al repo | **Elegido por Sergio** |
 | B. Carpeta dentro de `~/Code/divulgacion` | Rápido, skills a mano | Es el taller privado de Sergio; compartirlo expone todo; el corpus excede una pieza | Descartado |
 | C. Doc vivo (Claude Docs / Google Docs) + Drive | Cómodo para editar y comentar | El registro de licencias se desordena; sin trazabilidad hecho→fuente | Descartado |
 
-**GitHub para el corpus, Google Docs para redactar los productos** (decisión de Sergio y Jorge, 6 dic): los textos y guiones se escriben y comentan juntos en Docs; los hechos, fuentes y medios viven en el repo.
+**GitHub para el corpus, Google Docs para redactar los productos** (decisión de Sergio y JJ, 6 dic): los textos y guiones se escriben y comentan juntos en Docs; los hechos, fuentes y medios viven en el repo.
 
 Las skills de Divulgación (`guion-pieza-madre`, `adaptar-pieza`, `voz.md`) se usan **desde**
 este repo cuando toque hacer piezas; no se copian.
@@ -168,7 +168,7 @@ reel no te contó".
 > lado (`s001`, `j001`) y la verificación va en un PR propio después de fusionar.
 
 `AGENTS.md` es el archivo que leen todos los agentes, sean de Claude Code, Codex u otros, de
-Sergio o de Jorge. `CLAUDE.md` solo lo referencia.
+Sergio o de JJ. `CLAUDE.md` solo lo referencia.
 
 1. **Identidad.** Cada agente se identifica como `agente-sergio` o `agente-jorge` (o
    `agente-<persona>-<herramienta>`) en el frontmatter (`autor`), en el registro y en el
@@ -185,7 +185,7 @@ Sergio o de Jorge. `CLAUDE.md` solo lo referencia.
    al revés) y siempre de contexto nuevo: recibe la nota y las fuentes, no la conclusión del autor.
    **Revisión humana solo si queda duda:** fuentes que se contradicen, confianza media o baja, o un
    medio con licencia ambigua. Entonces el verificador marca `revision_humana: pendiente` y Sergio
-   o Jorge deciden (decisión de Sergio, 6 dic).
+   o JJ deciden (decisión de Sergio, 6 dic).
 5. **Traspaso.** Al terminar una sesión, el agente agrega una entrada en `docs/bitacora.md`:
    fecha, quién, qué hizo, qué dejó a medias y qué no se sabe aún.
 6. **Archivos que evitan choques.** Un archivo por hecho y por mito. En `registro.csv` y
@@ -198,7 +198,7 @@ Sergio o de Jorge. `CLAUDE.md` solo lo referencia.
 
 `scripts/pagina.py` genera un HTML único con: lista de hechos (estado, confianza, verificador),
 mitos con veredicto, galería de medios con licencia y atribución visibles, y pendientes del
-backlog. Se publica como artifact privado de Sergio; él la comparte con Jorge. Se regenera al
+backlog. Se publica como artifact privado de Sergio; él la comparte con JJ. Se regenera al
 fusionar cambios.
 
 ## 10. Contenido semilla (lista de partida, no cerrada)
@@ -218,7 +218,7 @@ revisa en la revisión semanal de la cartera.
 del mecanismo de defensa) y ≥3 mitos con veredicto.
 
 **Pendientes, en orden:**
-1. Montar el repo (Método IA), `AGENTS.md`, `verificar.py`, e invitar a Jorge como colaborador.
+1. Montar el repo (Método IA), `AGENTS.md`, `verificar.py`, e invitar a JJ como colaborador.
 2. Crear la carpeta compartida de Drive para videos.
 3. Investigar y redactar los hechos del **mecanismo de defensa** (el núcleo) con sus fuentes.
 4. Buscar medios libres del mecanismo, empezando por un video. Si no aparece ninguno con licencia
@@ -232,9 +232,9 @@ del mecanismo de defensa) y ≥3 mitos con veredicto.
 
 ## 12. Decisiones de Claude (corregibles)
 
-- Videos fuera de git (pesan). Viven en una carpeta compartida de Google Drive entre Sergio y Jorge; en el registro van la URL de origen, el enlace de Drive y un hash. Así los dos pueden verificar el mismo archivo.
+- Videos fuera de git (pesan). Viven en una carpeta compartida de Google Drive entre Sergio y JJ; en el registro van la URL de origen, el enlace de Drive y un hash. Así los dos pueden verificar el mismo archivo.
 - Fuentes de pago: primero se busca versión de acceso abierto (repositorio del autor, PMC, Unpaywall). Si no hay, se busca otra fuente primaria abierta; si tampoco, el hecho queda en confianza media y lo dice. No se escriben correos a autores.
-- `AGENTS.md` como protocolo neutro, para que sirva aunque Jorge use otro agente.
+- `AGENTS.md` como protocolo neutro, para que sirva aunque JJ use otro agente.
 - Formato YAML para fuentes y CSV para medios: ambos son fáciles de editar a mano y de leer
   por script.
 - El ángulo "lo que el reel no te contó" queda como propuesta, no como decisión.

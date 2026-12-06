@@ -142,7 +142,7 @@ def generar_html(raiz: Path) -> str:
 <title>Gallipato — revisión del corpus</title><style>{CSS}</style></head>
 <body><main>
 <h1>Gallipato — revisión del corpus</h1>
-<p class="sub"><em>Pleurodeles waltl</em> · Sergio Monsalve y Jorge Johnson · {estado}</p>
+<p class="sub"><em>Pleurodeles waltl</em> · Sergio Monsalve y JJ · {estado}</p>
 <div class="metas">{metas}</div>
 <h2>Hechos</h2><div class="lista">{_hechos(raiz)}</div>
 <h2>Mitos</h2><div class="lista">{_mitos(raiz)}</div>

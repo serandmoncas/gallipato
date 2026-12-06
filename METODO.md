@@ -1,6 +1,6 @@
 # Método de divulgación con corpus verificado
 
-> **Borrador v0 — piloto.** Propuesta de Sergio Monsalve y Jorge Johnson, redactada con Claude.
+> **Borrador v0 — piloto.** Propuesta de Sergio Monsalve y JJ, redactada con Claude.
 > El gallipato es el caso 1. Este documento cambia con cada caso.
 
 ## La idea en una línea
@@ -55,7 +55,7 @@ Una pieza pasa si cumple las seis:
 ## Cómo colaboramos
 
 - **Dos personas, sus agentes y un repo.** El corpus vive en GitHub; los agentes de Sergio y de
-  Jorge trabajan en ramas, se verifican entre sí y las personas aprueban los cambios. Reglas en
+  JJ trabajan en ramas, se verifican entre sí y las personas aprueban los cambios. Reglas en
   [`AGENTS.md`](AGENTS.md).
 - **Las personas deciden; los agentes investigan, redactan borradores y verifican.** La voz
   final de cada pieza es de quien la firma.
