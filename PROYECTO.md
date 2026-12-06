@@ -48,6 +48,6 @@ encontrarlo, verificarlo y contarlo bien.
 
 ## Nota de reingreso
 
-- **Dónde está:** repo creado; ver [`00-estado.md`](00-estado.md) y [`docs/bitacora.md`](docs/bitacora.md).
+- **Dónde está:** repo creado; ver [`00-estado.md`](00-estado.md) y [`docs/bitacora/`](docs/bitacora/).
 - **Siguiente acción:** el primer pendiente abierto de [`docs/backlog.md`](docs/backlog.md).
 - **Qué lo bloquea:** usuario de GitHub de un colaborador para invitarlo.

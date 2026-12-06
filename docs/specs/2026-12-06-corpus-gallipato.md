@@ -102,7 +102,7 @@ gallipato/
 └── docs/
     ├── specs/  plans/  decisiones/
     ├── backlog.md         # Tareas con dueño
-    ├── bitacora.md        # Traspasos entre agentes y personas
+    ├── bitacora/          # Traspasos: un archivo por sesión
     ├── licencias.md       # Política de licencias y dónde buscar medios libres
     └── aprendizajes.md
 ```
@@ -119,7 +119,7 @@ ia: redactora          # rol de la IA (escalera C5)
 autor: agente-sergio   # quién la escribió
 verificado_por: agente-colaborador  # distinto de autor; vacío si no se ha verificado
 verificado_fecha: 2026-12-07
-revision_humana: no    # no | pendiente | <persona>; "pendiente" si quedó duda
+revision_humana: "no"  # "no" | pendiente | <persona>; "pendiente" si quedó duda
 temas: [defensa, anatomia]
 ---
 Cuerpo: la idea en lenguaje llano (2–6 párrafos), con cita en línea [@heiss2009], enlaces a
@@ -162,6 +162,11 @@ reel no te contó".
 
 ## 8. Colaboración entre agentes (`AGENTS.md`)
 
+> **Nota (6 dic, tras la lectura fría del protocolo):** `AGENTS.md` es la versión vigente y
+> detalla estas reglas: el reclamo de una tarea es un PR borrador con el ID en el título (no una
+> edición del backlog), la bitácora es un archivo por sesión, los ids de medios llevan prefijo de
+> lado (`s001`, `j001`) y la verificación va en un PR propio después de fusionar.
+
 `AGENTS.md` es el archivo que leen todos los agentes, sean de Claude Code, Codex u otros, de
 Sergio o de un colaborador. `CLAUDE.md` solo lo referencia.
 
@@ -186,7 +191,7 @@ Sergio o de un colaborador. `CLAUDE.md` solo lo referencia.
 6. **Archivos que evitan choques.** Un archivo por hecho y por mito. En `registro.csv` y
    `fuentes.yaml` solo se agregan renglones; para corregir uno existente se abre un PR que lo
    diga en el título.
-7. **Chequeo antes de PR.** `python3 scripts/verificar.py` debe pasar, y su salida va en el PR.
+7. **Chequeo antes de PR.** `uv run scripts/verificar.py .` debe pasar, y su salida va en el PR.
 8. **Límites.** Ningún agente publica, envía correos ni marca pasos de un humano como hechos.
 
 ## 9. Página de revisión

@@ -1,22 +1,30 @@
-# Definición de hecho — contenido
+# Definición de hecho — corpus del gallipato
 
-## Nota (para pasar a `perenne`)
+## Hecho: `semilla` → `brote`
 
-- [ ] El título es una proposición y la nota tiene una sola idea.
-- [ ] Al menos 1 enlace de entrada y 1 de salida; los términos enlazados al glosario.
-- [ ] Se entiende si se llega en frío (lo confirma el lector frío).
-- [ ] Las fuentes están verificadas y `verificado` tiene fecha. No queda ningún `[VERIFICAR]`.
-- [ ] Se aplicó la hoja de estilo de `voz.md`.
-- [ ] El campo `ia` es honesto.
-- [ ] Si lleva narración: el guion para el oído y el audio están revisados.
+- [ ] Título-proposición, una sola idea, slug válido.
+- [ ] Cada afirmación tiene fuente abierta y revisada por quien la escribió.
+- [ ] Lo verificó otro agente o persona, de contexto nuevo, contra las fuentes (regla 4 de `AGENTS.md`).
+- [ ] `uv run scripts/verificar.py .` sin errores.
 
-## Recorrido
+## Hecho: `brote` → `perenne`
 
-Ver la DoD dentro de `recorridos/TEMPLATE.md`.
+Lo marca **una persona** (Sergio o un colaborador), no un agente, cuando además:
 
-## Sitio (cada publicación)
+- [ ] Tiene al menos 1 enlace de entrada y 1 de salida a otros hechos.
+- [ ] Se entiende si se llega en frío (lector frío con `docs/rubrica-lector-frio.md`).
+- [ ] Se aplicó la hoja de estilo de `voz.md` y el campo `ia` es honesto.
+- [ ] Se usó en un producto sin que hubiera que corregirlo.
 
-- [ ] Sin enlaces rotos ni notas huérfanas (`docs/chequeo-grafo.md`).
-- [ ] Grafo revisado: sin islas que no se puedan alcanzar.
-- [ ] La página "Sobre este manual" está al día (qué hizo la IA).
-- [ ] El build sale desde git sin pasos manuales.
+## Medio
+
+- [ ] Licencia admitida y confirmada en la página de origen (`docs/licencias.md`).
+- [ ] Atribución TASL lista para copiar.
+- [ ] `revisado_por` lleno por alguien distinto de `agregado_por`.
+
+## Corpus v1
+
+- [ ] ≥15 hechos verificados, ≥10 medios (al menos 1 video del mecanismo o el hallazgo de que no
+  existe libre), ≥3 mitos con veredicto.
+- [ ] Sin `revision_humana: pendiente` sin decidir.
+- [ ] Página de revisión regenerada y compartida.

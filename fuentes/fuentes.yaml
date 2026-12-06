@@ -1,0 +1,8 @@
+# Catálogo de fuentes. Solo se agrega al final; el id nunca se cambia.
+# Archivo vacío = sin fuentes. Esquema (ver AGENTS.md):
+# - id: heiss2010defensa
+#   tipo: articulo-revisado   # articulo-revisado | libro | institucion | base-de-datos | divulgacion
+#   cita: "Apellido, N. et al. (2010). Título. Revista, vol(n), pp."
+#   doi: "10.xxxx/xxxx"       # o url:
+#   acceso: abierto           # abierto | cerrado
+#   consultado: 2026-12-06
