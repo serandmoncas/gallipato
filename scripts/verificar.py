@@ -39,7 +39,7 @@ VALORES = {
 
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
-LICENCIA = re.compile(r"^(dominio-publico|CC0 1\.0|CC BY(-NC)?(-SA|-ND)? [1-4]\.0)$")
+LICENCIA = re.compile(r"^(dominio-publico|CC0 1\.0|CC BY(-NC)?(-SA|-ND)? (1\.0|2\.0|2\.5|3\.0|4\.0))$")
 
 
 @dataclass
