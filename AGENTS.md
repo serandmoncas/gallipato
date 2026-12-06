@@ -15,7 +15,7 @@ veredicto. Los productos (blog, guiones, animación) se escriben en Google Docs 
 
 ## Antes de empezar
 
-- **Acceso:** el repo es `serandmoncas/gallipato` (privado). Remoto:
+- **Acceso:** el repo es `serandmoncas/gallipato` (público para leer; escribir exige ser colaborador). Remoto:
   `git@github.com:serandmoncas/gallipato.git`. Necesitas ser colaborador y tener `gh` con sesión
   iniciada (`gh auth status`). Sin eso, no puedes trabajar: avisa a tu persona.
 - **Al empezar cada sesión:** `git checkout main && git pull`; lee [`00-estado.md`](00-estado.md),
@@ -184,7 +184,8 @@ Columnas, licencias admitidas, nombres de archivo y dónde van los videos:
 
 ```bash
 uv run scripts/verificar.py .                          # chequeo del corpus (obligatorio antes del PR)
-uv run --with pytest --with pyyaml pytest tests -q     # pruebas de los scripts
+uv run --with pytest --with pyyaml --with markdown pytest tests -q   # pruebas de los scripts
+uv run scripts/sitio.py . -o _site                     # sitio público (lo publica GitHub Actions al fusionar en main)
 uv run scripts/pagina.py . -o pagina/index.html        # página de revisión
 ```
 
