@@ -205,3 +205,15 @@ def test_slug_de_mito_invalido(corpus_minimo):
     from conftest import MITO_META
     corpus_minimo.escribir_mito("mito con espacios", dict(MITO_META))
     assert any("mito con espacios" in e and "slug" in e for e in errores(corpus_minimo))
+
+
+def test_licencia_version_2_5_se_admite(corpus_minimo, medio):
+    medio["licencia"] = "CC BY-SA 2.5"
+    corpus_minimo.escribir_medios([medio])
+    assert errores(corpus_minimo) == []
+
+
+def test_licencia_version_inexistente(corpus_minimo, medio):
+    medio["licencia"] = "CC BY 3.5"
+    corpus_minimo.escribir_medios([medio])
+    assert any("m001" in e and "licencia" in e for e in errores(corpus_minimo))
