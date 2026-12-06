@@ -6,3 +6,57 @@
 #   doi: "10.xxxx/xxxx"       # o url:
 #   acceso: abierto           # abierto | cerrado
 #   consultado: 2026-12-06
+- id: heiss2010costillas
+  tipo: articulo-revisado
+  cita: "Heiss, E., Natchev, N., Salaberger, D., Gumpenberger, M., Rabanser, A. & Weisgram, J. (2010). Hurt yourself to hurt your enemy: new insights on the function of the bizarre antipredator mechanism in the salamandrid Pleurodeles waltl. Journal of Zoology, 280(2), 156–162."
+  doi: "10.1111/j.1469-7998.2009.00631.x"
+  acceso: cerrado   # resumen abierto en el repositorio de la FH Oberösterreich (pure.fh-ooe.at)
+  consultado: 2026-12-06
+- id: nowak1978costillas
+  tipo: articulo-revisado
+  cita: "Nowak, R. T. & Brodie, E. D., Jr. (1978). Rib penetration and associated antipredator adaptations in the salamander Pleurodeles waltl (Salamandridae). Copeia, 1978(3), 424–429."
+  doi: "10.2307/1443606"
+  acceso: cerrado   # solo se leyó el resumen
+  consultado: 2026-12-06
+- id: zamora2023senuelo
+  tipo: articulo-revisado
+  cita: "Zamora-Camacho, F. J. (2023). Contextualising the bizarre: The integrated functioning of rib puncture as an antipredator defence in the Iberian ribbed newt (Pleurodeles waltl). Freshwater Biology, 68(3), 462–472."
+  doi: "10.1111/fwb.14039"
+  acceso: abierto   # CC BY 4.0
+  consultado: 2026-12-06
+- id: amphibiaweb2013gallipato
+  tipo: base-de-datos
+  cita: "AmphibiaWeb (2013). Pleurodeles waltl: Spanish newt. Redactada por A. van der Meijden (1999), editada por V. T. Vredenburg, actualizada por A. T. Chang. University of California, Berkeley."
+  url: "https://amphibiaweb.org/species/4278"
+  acceso: abierto
+  consultado: 2026-12-06
+- id: salvador2015gallipato
+  tipo: institucion
+  cita: "Salvador, A. (2015). Gallipato – Pleurodeles waltl. En: Salvador, A. & Martínez-Solano, I. (eds.), Enciclopedia Virtual de los Vertebrados Españoles. Museo Nacional de Ciencias Naturales, Madrid."
+  url: "http://www.vertebradosibericos.org/anfibios/plewal.html"
+  acceso: abierto
+  consultado: 2026-12-06
+- id: paolino2023europa
+  tipo: articulo-revisado
+  cita: "Paolino, G., Di Nicola, M. R., Avella, I. & Mercuri, S. R. (2023). Venomous bites, stings and poisoning by European vertebrates as an overlooked and emerging medical problem: recognition, clinical aspects and therapeutic management. Life, 13(6), 1228."
+  doi: "10.3390/life13061228"
+  acceso: abierto
+  consultado: 2026-12-06
+- id: fuchs2022picadura
+  tipo: articulo-revisado
+  cita: "Fuchs, J., Hvozdara, L. & Weiler, S. (2022). Possible envenomation by a sting by Pleurodeles waltl (Iberian Ribbed Newt) resulting in mild symptoms. Clinical Toxicology, 60(1), 137–139."
+  doi: "10.1080/15563650.2021.1930030"
+  acceso: cerrado   # solo se leyó el título
+  consultado: 2026-12-06
+- id: gendreau2021ttx
+  tipo: articulo-revisado
+  cita: "Gendreau, K. L., Hornsby, A. D., Hague, M. T. J. & McGlothlin, J. W. (2021). Gene conversion facilitates the adaptive evolution of self-resistance in highly toxic newts. Molecular Biology and Evolution, 38(10), 4077–4094."
+  doi: "10.1093/molbev/msab182"
+  acceso: abierto
+  consultado: 2026-12-06
+- id: hoelker2009caudata
+  tipo: divulgacion
+  cita: "Hoelker, S. (2009). Defense Mechanisms of the Spanish Ribbed Newt. Caudata Culture."
+  url: "https://caudata.org/cc/articles/Pleurodeles_defense.shtml"
+  acceso: abierto
+  consultado: 2026-12-06

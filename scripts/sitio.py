@@ -6,7 +6,8 @@
 
 Uso: uv run scripts/sitio.py [raiz] [-o _site]
 Páginas: index.html (método + enlaces), corpus.html (página de revisión) y
-productos/<nombre>.html (una por carpeta de productos/ con README.md).
+productos/<nombre>/index.html (una por carpeta de productos/ con README.md).
+Las imágenes se enlazan como ../../medios/fotos/<archivo>, que funciona igual en GitHub y en el sitio.
 """
 from __future__ import annotations
 
@@ -78,20 +79,23 @@ def construir(raiz: Path, salida: Path) -> None:
     if salida.exists():
         shutil.rmtree(salida)
     (salida / "productos").mkdir(parents=True)
+    fotos = raiz / "medios" / "fotos"
+    if fotos.is_dir():
+        shutil.copytree(fotos, salida / "medios" / "fotos", ignore=shutil.ignore_patterns(".*"))
 
     productos = _productos(raiz)
     for nombre, titulo, readme in productos:
         html = _md_a_html(readme.read_text(encoding="utf-8"))
-        (salida / "productos" / f"{nombre}.html").write_text(_pagina(titulo, html, base="../"), encoding="utf-8")
-        for recurso in readme.parent.iterdir():  # imágenes del producto, junto a su página
+        destino = salida / "productos" / nombre
+        destino.mkdir()
+        (destino / "index.html").write_text(_pagina(titulo, html, base="../../"), encoding="utf-8")
+        for recurso in readme.parent.iterdir():  # imágenes propias del producto, junto a su página
             if recurso.suffix.lower() in {".png", ".jpg", ".jpeg", ".svg", ".gif", ".webp"}:
-                destino = salida / "productos" / nombre
-                destino.mkdir(exist_ok=True)
                 shutil.copy2(recurso, destino / recurso.name)
 
     metodo = raiz / "METODO.md"
     texto = metodo.read_text(encoding="utf-8") if metodo.exists() else "# Gallipato\n"
-    tarjetas = "".join(f'<a href="productos/{escape(n)}.html"><b>{escape(t)}</b></a>' for n, t, _ in productos)
+    tarjetas = "".join(f'<a href="productos/{escape(n)}/"><b>{escape(t)}</b></a>' for n, t, _ in productos)
     cuerpo = (_md_a_html(texto)
               + '<h2>Ejemplos de piezas (piloto)</h2>'
               + (f'<div class="tarjetas">{tarjetas}</div>' if tarjetas else '<p class="vacio">Aún no hay piezas.</p>')
