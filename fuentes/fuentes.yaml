@@ -60,3 +60,27 @@
   url: "https://caudata.org/cc/articles/Pleurodeles_defense.shtml"
   acceso: abierto
   consultado: 2026-12-06
+- id: spicer2018ttx
+  tipo: articulo-revisado
+  cita: "Spicer, M. M., Stokes, A. N., Chapman, T. L., Brodie, E. D. Jr., Brodie, E. D. III & Gall, B. G. (2018). An investigation into tetrodotoxin (TTX) levels associated with the red dorsal spots in eastern newt (Notophthalmus viridescens) efts and adults. Journal of Toxicology, 2018, 9196865."
+  doi: "10.1155/2018/9196865"
+  acceso: abierto   # CC BY 4.0; texto completo en Europe PMC (PMC6139183)
+  consultado: 2026-12-06
+- id: wanninger2018glandulas
+  tipo: articulo-revisado
+  cita: "Wanninger, M., Schwaha, T. & Heiss, E. (2018). Form and function of the skin glands in the Himalayan newt Tylototriton verrucosus. Zoological Letters, 4, 15."
+  doi: "10.1186/s40851-018-0095-x"
+  acceso: abierto   # CC BY 4.0; texto completo en Europe PMC (PMC5998448)
+  consultado: 2026-12-06
+- id: macaluso2022fosiles
+  tipo: articulo-revisado
+  cita: "Macaluso, L., Mannion, P. D., Evans, S. E., Carnevale, G., Monti, S., Marchitelli, D. & Delfino, M. (2022). Biogeographic history of Palearctic caudates revealed by a critical appraisal of their fossil record quality and spatio-temporal distribution. Royal Society Open Science, 9(11), 220935."
+  doi: "10.1098/rsos.220935"
+  acceso: abierto   # CC BY 4.0; texto completo en Europe PMC (PMC9709575)
+  consultado: 2026-12-06
+- id: frost2026asw
+  tipo: base-de-datos
+  cita: "Frost, D. R. (2026). Amphibian Species of the World: an Online Reference, versión 6.2. Ficha de Pleurodeles waltl Michahelles, 1830. American Museum of Natural History, Nueva York."
+  url: "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Pleurodelinae/Pleurodeles/Pleurodeles-waltl"
+  acceso: abierto
+  consultado: 2026-12-06

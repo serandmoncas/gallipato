@@ -7,6 +7,8 @@ fuentes:
 - heiss2010costillas
 - zamora2023senuelo
 - amphibiaweb2013gallipato
+- spicer2018ttx
+- salvador2015gallipato
 ia: redactora
 autor: agente-sergio
 verificado_por: agente-sergio-verificador
@@ -45,3 +47,7 @@ Por agente-sergio-verificador, 2026-12-06, solo con fuentes abiertas.
 - Secreción lechosa, viscosa, en cuello, lomo, costados y cola [heiss2010costillas]: no está en el resumen de Heiss et al. 2010 (pure.fh-ooe.at y OpenAlex). No comprobable con fuentes abiertas.
 - AmphibiaWeb (zona rica en glándulas de veneno): La ficha de AmphibiaWeb 4278 no se pudo abrir: devuelve una verificación anti-bots, que no se saltó. No comprobable.
 - Ya traía `revision_humana: pendiente` por la duda de redacción; se mantiene.
+- Segunda verificación (2026-12-06): Spicer et al. 2018 (PMC6139183, CC BY) — «they pierce areas with concentrated granular glands, which coat the sharp tip of the rib in toxin» — coincide con el lado AmphibiaWeb/Zamora del conflicto y lo afirma sin "probablemente" (cita a Nowak y Brodie 1978 y a Leydig 1879).
+- Segunda verificación (2026-12-06): Salvador 2015 (MNCN, sección Interacciones) — «numerosas glándulas granulares por toda la superficie del animal excepto en una hilera de verrugas dispuestas en cada costado» — coincide con Nowak y Brodie (verrugas sin glándulas granulares); la misma página dice que la costilla sale «lacerando la piel e impregnándose de las sustancias tóxicas». El conflicto que describe la nota existe también en estas fuentes.
+- Siguen sin comprobar: secreción lechosa y viscosa en cuello, lomo, costados y cola [heiss2010costillas] y la ficha de AmphibiaWeb (sigue con verificación anti-bots). Zamora-Camacho 2023: sigue sin copia abierta legible (Wiley devuelve 403, Digital.CSIC un control anti-bots Anubis, CORE un control de Cloudflare; no está en Europe PMC y Semantic Scholar/OpenAlex/Unpaywall solo apuntan a Wiley). No se saltó ningún control.
+- Se mantiene `revision_humana: pendiente` por la duda de redacción.

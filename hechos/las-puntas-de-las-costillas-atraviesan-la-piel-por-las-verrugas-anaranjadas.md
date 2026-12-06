@@ -6,6 +6,7 @@ fuentes:
 - heiss2010costillas
 - nowak1978costillas
 - amphibiaweb2013gallipato
+- salvador2015gallipato
 ia: redactora
 autor: agente-sergio
 verificado_por: agente-sergio-verificador
@@ -34,3 +35,6 @@ Por agente-sergio-verificador, 2026-12-06, solo con fuentes abiertas.
 - Las puntas salen por las verrugas laterales: resumen de Nowak & Brodie 1978 (OpenAlex, mismo texto que JSTOR): "The sharp rib tips of Pleurodeles waltl penetrate the lateral warts". Coincide.
 - AmphibiaWeb: La ficha de AmphibiaWeb 4278 no se pudo abrir: devuelve una verificación anti-bots, que no se saltó.
 - Entre ocho y diez verrugas anaranjadas, una sobre cada costilla; perforación confirmada en cortes de tejido [heiss2010costillas]: el resumen de Heiss et al. 2010 (pure.fh-ooe.at y OpenAlex) no lo dice (solo "project freely from the sides of the trunk as spines"). No comprobable con fuentes abiertas.
+- Segunda verificación (2026-12-06): Salvador 2015 (MNCN, sección Interacciones) — «impulsando hacia afuera la punta de las costillas justo por el centro de cada verruga» — coincide.
+- Segunda verificación (2026-12-06): Salvador 2015 (sección Identificación) — «En cada costado hay una hilera de 7 a 10 manchas anaranjadas o amarillentas» — parecido pero no igual a "entre ocho y diez", y habla de manchas, no de verrugas sobre cada costilla. No confirma la cifra atribuida a Heiss.
+- Siguen sin comprobar: 8–10 verrugas, una sobre cada costilla; perforación confirmada en cortes de tejido; la ficha de AmphibiaWeb (sigue con verificación anti-bots). Heiss et al. 2010: Unpaywall y OpenAlex lo dan como cerrado, sin copia de repositorio; no se encontró ningún artículo abierto que repita este dato.
