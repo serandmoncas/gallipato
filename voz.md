@@ -5,8 +5,8 @@
 
 ## Quién habla y a quién
 
-Sergio Monsalve y Jorge Johnson, a un público general curioso. La voz de Sergio está descrita en
-`~/Code/divulgacion/voz.md` (no se copia aquí; se lee allá). La de Jorge está por describir.
+Sergio Monsalve y JJ, a un público general curioso. La voz de Sergio está descrita en
+`~/Code/divulgacion/voz.md` (no se copia aquí; se lee allá). La de JJ está por describir.
 
 ## Registro
 
@@ -15,7 +15,7 @@ Tuteo, cercano, con asombro honesto: el animal ya es sorprendente, no hace falta
 
 ## Muestras de la voz (escritas por el autor, sin IA)
 
-<!-- Pendiente: 3–5 párrafos de Sergio y de Jorge. -->
+<!-- Pendiente: 3–5 párrafos de Sergio y de JJ. -->
 
 ## Sí
 
