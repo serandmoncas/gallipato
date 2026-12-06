@@ -15,7 +15,7 @@ Se escriben exactamente así en la columna `licencia`:
 |---|---|---|
 | Dominio público | `dominio-publico` | |
 | CC0 | `CC0 1.0` | |
-| CC BY | `CC BY 4.0` (o 2.0, 3.0) | Atribución obligatoria |
+| CC BY | `CC BY 4.0` (o 1.0, 2.0, 2.5, 3.0) | Atribución obligatoria; aplica igual a las demás |
 | CC BY-SA | `CC BY-SA 4.0` | Lo derivado se comparte igual |
 | CC BY-NC | `CC BY-NC 4.0` | `no_comercial: si` |
 | CC BY-NC-SA | `CC BY-NC-SA 4.0` | `no_comercial: si` |
