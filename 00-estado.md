@@ -1,7 +1,8 @@
 # Estado — Gallipato
 
 > Se actualiza al final de cada sesión. Los pasos **[Sergio]** y **[Jorge]** solo los marcan ellos.
-> Tareas en [`docs/backlog.md`](docs/backlog.md); traspasos en [`docs/bitacora.md`](docs/bitacora.md).
+> Lo actualiza Sergio (o su agente) en la revisión semanal. Tareas en [`docs/backlog.md`](docs/backlog.md);
+> traspasos en [`docs/bitacora/`](docs/bitacora/).
 
 ## Hecho
 
