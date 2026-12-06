@@ -69,4 +69,10 @@ pasa). Los videos **no** van a git:
 - De YouTube: **no se descargan con herramientas externas** (lo prohíben sus términos); se
   registra el enlace. Cómo usarlos en un producto se decide en la spec de ese producto.
 
-**Carpeta de Drive de videos:** _(pendiente, GP-002)_
+**Carpeta de Drive de medios:** [Gallipato — medios](https://drive.google.com/drive/folders/1MIBYD57ut6jv3mNMsGFHyv1hXAYJJmRX)
+(acceso restringido: la ven solo quienes estén invitados). Subcarpetas:
+
+- `01-grabaciones`: lo que grabamos nosotros (voces, tomas a cámara).
+- `02-videos-libres`: videos con licencia libre descargados de su sitio (nunca de YouTube).
+- `03-animacion`: renders de la animación.
+- `04-exportes`: piezas terminadas, listas para subir.
