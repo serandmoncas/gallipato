@@ -30,8 +30,8 @@ VOZ = "es-CO-GonzaloNeural"
 ESCENAS = [
     ("Este animal se clava sus propias costillas… desde adentro.",
      "s003-adulto-rio-duraton.jpg", "¿Costillas envenenadas?", "David Perez · CC BY 3.0", False),
-    ("Es el gallipato, un tritón de España y Portugal. Cuando lo atrapan, gira las costillas hacia adelante, hasta sesenta y cinco grados.",
-     ("anim", 2.5), "Gira las costillas hasta 65°", "", True),
+    ("Es el gallipato, un tritón de España y Portugal. Cuando lo atrapan, gira las costillas hacia adelante.",
+     ("anim", 2.5), "Gira las costillas", "", True),
     ("Y las puntas salen por estas verrugas naranjas. No tiene agujeros: rompe su propia piel, cada vez.",
      "s001-gallipato-flecha.png", "Sin poros. Se rompe la piel.", "Václav Gvoždík · CC BY-SA 2.5", False),
     ("Pero ojo: las costillas no tienen veneno. El veneno lo suelta la piel. Que la punta salga untada es una suposición de 1978. Nadie lo ha medido.",
@@ -79,7 +79,7 @@ def capa_html(fondo, titulo, credito, pv) -> str:
     caja = (f'<div class="caja"><h1>{escape(titulo)}</h1>{marca}</div>' if foto else
             f'<div class="caja" style="top:1720px;bottom:auto">{marca}</div>')
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{foto}'
-            f'<div class="ia">Voz sintética (borrador) · gallipato v1</div>{caja}'
+            f'<div class="ia"{"" if foto else " style=\"top:auto;bottom:90px\""}>Voz sintética (borrador) · gallipato v1</div>{caja}'
             f'<div class="credito">{escape(credito)}</div></body></html>')
 
 
