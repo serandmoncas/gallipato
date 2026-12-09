@@ -46,7 +46,7 @@ La licencia se confirma **en la página de origen del archivo**, nunca en el bus
 
 | Columna | Qué va |
 |---|---|
-| `id` | `s001`, `s002`… (lado de Sergio) o `j001`, `j002`… (lado de un colaborador). Nunca se cambia |
+| `id` | `s001`, `s002`… (lado de Sergio) o `c001`, `c002`… (lado de un colaborador). Nunca se cambia |
 | `archivo` | Fotos: `<id>-<slug-corto>.<ext>` dentro de `medios/fotos/` (p. ej. `s001-gallipato-adulto.jpg`). Videos: nombre del archivo en la carpeta de Drive, o vacío si solo se enlaza |
 | `tipo` | `foto` \| `video` \| `ilustracion` |
 | `descripcion` | Qué se ve, en una frase |

@@ -10,7 +10,7 @@
 
 Divulgar al gallipato (*Pleurodeles waltl*) a partir de lo que nos atrapó en un reel: su defensa
 con las costillas. Primero un **corpus** de hechos verificados con fuente y medios con licencia
-libre; luego, en varias rondas entre Sergio y un colaborador, subproductos para blogs, YouTube y
+libre; luego, en varias rondas, subproductos para blogs, YouTube y
 redes. Spec: [`docs/specs/2026-12-06-corpus-gallipato.md`](docs/specs/2026-12-06-corpus-gallipato.md).
 
 ## Para quién
@@ -48,6 +48,6 @@ encontrarlo, verificarlo y contarlo bien.
 
 ## Nota de reingreso
 
-- **Dónde está:** repo creado; ver [`00-estado.md`](00-estado.md) y [`docs/bitacora/`](docs/bitacora/).
+- **Dónde está:** proyecto personal de Sergio desde el 8 dic (el colaborador inicial no participará); piloto publicado; ver [`00-estado.md`](00-estado.md) y [`docs/bitacora/`](docs/bitacora/).
 - **Siguiente acción:** el primer pendiente abierto de [`docs/backlog.md`](docs/backlog.md).
-- **Qué lo bloquea:** usuario de GitHub de un colaborador para invitarlo.
+- **Qué lo bloquea:** nada externo; es un proyecto personal de Sergio.

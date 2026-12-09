@@ -6,12 +6,12 @@
 | **Promesa** | Entender cómo se defiende el gallipato de verdad, y por qué "costillas envenenadas" se queda corto |
 | **Hechos que usa** | [giro de costillas](../../hechos/el-gallipato-gira-sus-costillas-hacia-adelante-cuando-se-siente-amenazado.md) · [salen por las verrugas](../../hechos/las-puntas-de-las-costillas-atraviesan-la-piel-por-las-verrugas-anaranjadas.md) · [sin poros](../../hechos/la-piel-del-gallipato-no-tiene-poros-se-rompe-de-nuevo-en-cada-defensa.md) · [la costilla probablemente se impregna](../../hechos/la-costilla-probablemente-se-impregna-de-la-secrecion-toxica-al-salir.md) · [costillas no venenosas](../../hechos/las-costillas-del-gallipato-no-son-venenosas-son-un-arma-mecanica.md) · [toxicidad](../../hechos/la-secrecion-del-gallipato-es-letal-para-ratones-e-irrita-a-personas.md) · [se recupera](../../hechos/el-gallipato-se-recupera-de-sus-propias-heridas-sin-dano-aparente.md) · [primero huye](../../hechos/la-primera-defensa-del-gallipato-es-huir.md) · [señuelo](../../hechos/las-verrugas-anaranjadas-podrian-atraer-los-ataques-hacia-la-zona-armada.md) · [no es único](../../hechos/el-gallipato-no-es-el-unico-animal-que-saca-las-costillas.md) |
 | **Medios que usa** | s001, s003 (atribuciones al final) |
-| **Uso de IA** | Borrador escrito por Claude a partir del corpus; investigación y verificación hechas por agentes. Falta la reescritura con la voz de Sergio y un colaborador |
+| **Uso de IA** | Borrador escrito por Claude a partir del corpus; investigación y verificación hechas por agentes. Falta la reescritura con la voz de Sergio |
 | **Estado** | Borrador de piloto |
 
 ---
 
-Hace unos días un colaborador y yo vimos un reel sobre un bicho que no conocíamos: el **gallipato**, un
+Hace unos días un amigo y yo vimos un reel sobre un bicho que no conocíamos: el **gallipato**, un
 tritón de España, Portugal y Marruecos. El reel decía que tiene *costillas envenenadas* y que las
 saca por la piel para defenderse. Nos quedamos pegados. Y como no queríamos repetir algo que
 leímos en un reel, nos pusimos a buscar qué dicen los que lo han estudiado.
@@ -78,7 +78,7 @@ te toques los ojos.
 
 ## Por qué te cuento todo esto
 
-Porque este post es un experimento. un colaborador y yo estamos armando un método para hacer divulgación
+Porque este post es un experimento. Estoy armando un método para hacer divulgación
 que valga la pena: primero juntamos lo que se sabe, con fuentes y verificado; después lo contamos.
 Todo lo que leíste aquí está respaldado en un corpus abierto, con cada fuente y cada duda a la
 vista: [github.com/serandmoncas/gallipato](https://github.com/serandmoncas/gallipato).

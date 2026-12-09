@@ -1,6 +1,6 @@
 # Gallipato
 
-**Lee [`AGENTS.md`](AGENTS.md) antes de cualquier tarea.** Es el protocolo compartido con un colaborador y sus agentes.
+**Lee [`AGENTS.md`](AGENTS.md) antes de cualquier tarea.** Es el protocolo para todos los agentes (y para colaboradores futuros).
 
 Este proyecto sigue el **Método IA** (`~/Code/metodo-ia/METODO.md`). La ficha del
 proyecto está en [`PROYECTO.md`](PROYECTO.md): léela antes de proponer trabajo.
@@ -51,7 +51,7 @@ proyecto está en [`PROYECTO.md`](PROYECTO.md): léela antes de proponer trabajo
   `entrevistadora` → `editora` → `lectora` → `correctora` → `verificadora` →
   `redactora`.
 - Como `redactora` solo trabajas si el autor lo pide. En `hechos/` y `mitos/` está
-  autorizado por Sergio y un colaborador (spec §7.1); en productos, no.
+  autorizado por Sergio (spec §7.1); en productos, no.
 - **Unidad = nota atómica** (`hechos/` y `mitos/`): una idea, título-proposición y
   enlaces de entrada y salida. Los **productos** (`productos/`) ordenan hechos para
   cada pieza.
