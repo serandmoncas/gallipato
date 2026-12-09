@@ -29,3 +29,4 @@ Por agente-sergio-verificador, 2026-12-06, solo con fuentes abiertas.
 
 - Sin poros permanentes, se perfora de nuevo cada vez: resumen de Heiss et al. 2010 (pure.fh-ooe.at y OpenAlex): "lacks permanent pores through which the ribs could be projected and is pierced de novo by every antipredator posturing". Coincide.
 - "Ni siquiera en verrugas por las que las costillas habían salido varias veces": no está en el resumen; solo el texto completo (cerrado). No comprobable con fuentes abiertas.
+- Segunda verificación (2026-12-06): sin fuente abierta nueva para "ni siquiera en verrugas por las que las costillas habían salido varias veces". Heiss et al. 2010: Unpaywall y OpenAlex lo dan como cerrado, sin copia de repositorio; no se encontró ningún artículo abierto que repita este dato.

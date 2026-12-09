@@ -5,6 +5,7 @@ confianza: alta
 fuentes:
 - heiss2010costillas
 - zamora2023senuelo
+- salvador2015gallipato
 ia: redactora
 autor: agente-sergio
 verificado_por: agente-sergio-verificador
@@ -38,3 +39,6 @@ Por agente-sergio-verificador, 2026-12-06, solo con fuentes abiertas.
 - 65°: el resumen dice "The maximum measured angle to which the ribs moved was 65°". La frase se lee más bien como ángulo final, no como cuánto gira. La nota afirma lo contrario (65° = giro, 92° = ángulo final); solo el texto completo (cerrado) lo resuelve. **Duda para revisión humana.**
 - Cuatro animales, de 27° a 92°, estímulos suaves, columna enderezada con músculos dorsales: no están en el resumen. No comprobable con fuentes abiertas.
 - El texto completo de Zamora-Camacho 2023 (CC BY) no se pudo abrir: Wiley y Digital.CSIC devuelven una página anti-bots, que no se saltó. Su resumen no trata el giro.
+- Segunda verificación (2026-12-06): Salvador 2015 (MNCN, sección Interacciones) — «gira las costillas hacia delante con un ángulo máximo de 65º (Heiss et al., 2010)» — coincide en que giran hacia adelante, pero lee 65° como ángulo máximo, igual que el resumen de Heiss. **Contradice** la lectura de la nota (65° = cuánto gira; 92° = ángulo final) y refuerza la duda ya anotada.
+- Segunda verificación (2026-12-06): la misma fuente dice que «contrae la pared abdominal impulsando hacia afuera la punta de las costillas»; no habla de músculos dorsales ni de enderezar la columna. No confirma ni desmiente esa parte.
+- Siguen sin comprobar: cuatro animales, de 27° a 92°, estímulos suaves, columna enderezada con músculos dorsales, articulación que impide moverse arriba y abajo. Heiss et al. 2010: Unpaywall y OpenAlex lo dan como cerrado, sin copia de repositorio; no se encontró ningún artículo abierto que repita este dato.
