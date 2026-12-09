@@ -56,7 +56,7 @@ se ve al instante sin esperar a que nadie fusione.
    comentario.
 4. **Abandono:** un PR borrador sin commits en 7 días puede retomarse, dejando un comentario en
    él y avisando en la bitácora.
-5. Solo tomas tareas cuyo dueño sea tu nombre o tu persona. Los pasos `[Sergio]` o `[un colaborador]`
+5. Solo tomas tareas cuyo dueño sea tu nombre o tu persona. Los pasos `[Sergio]` o `[Colaborador]`
    los hace y marca esa persona.
 6. Tareas grandes (como GP-006) se parten en varios PR por tema. **No inventes IDs `GP-NNN`**:
    si ves trabajo nuevo, propónlo en la descripción de tu PR y una persona lo agrega.
@@ -66,7 +66,7 @@ se ve al instante sin esperar a que nadie fusione.
 ### 3. Escribir hechos
 - Antes de escribir, busca si ya existe: `grep -ril "<palabra clave>" hechos/`. Si existe uno
   parecido, enlázalo o propón corregirlo; no dupliques.
-- Los agentes escriben como `ia: redactora` en `hechos/` y `mitos/`: Sergio y un colaborador lo
+- Los agentes escriben como `ia: redactora` en `hechos/` y `mitos/`: Sergio lo
   autorizaron para el corpus (spec §7.1).
 - **Fuentes:** abre cada fuente; nunca cites de memoria ni inventes una referencia. Si la
   primaria es de pago, busca versión abierta (PubMed Central, Unpaywall, repositorio del autor).
@@ -87,7 +87,7 @@ Verificar es contrastar la nota contra sus fuentes, no opinar.
   sección `## Verificación` con lo que comprobaste. En medios, solo llenas `revisado_por`
   (excepción a la regla 6). No reescribes el texto del autor.
 - **Si queda duda** (fuentes que se contradicen, confianza media o baja, licencia ambigua),
-  marcas `revision_humana: pendiente` y la explicas en `## Verificación`. Sergio o un colaborador deciden.
+  marcas `revision_humana: pendiente` y la explicas en `## Verificación`. Sergio decide.
 - Una persona también puede verificar (`verificado_por: colaborador`).
 - Los mitos no se verifican aparte: dependen de los hechos que enlazan y de la revisión del PR.
 
@@ -101,7 +101,7 @@ Al terminar, crea `docs/bitacora/AAAA-MM-DD-<tu-nombre>-<GP-NNN>.md` con:
 - `fuentes/fuentes.yaml` y `medios/registro.csv`: solo **agregas al final**. Para corregir una
   entrada, PR aparte con título `Corrige: …`. Nunca cambies un `id`.
 - **IDs sin choques:**
-  - Medios: prefijo de tu lado + número: `s001`, `s002`… (Sergio) y `j001`, `j002`… (un colaborador).
+  - Medios: prefijo de tu lado + número: `s001`, `s002`… (Sergio) y `c001`, `c002`… (un colaborador).
   - Fuentes: `apellido` del primer autor + año + palabra clave (`heiss2010defensa`). Antes de
     agregar una, busca su DOI o URL en el archivo: si ya está, usa ese id.
 - **Conflictos de git:** antes de pasar el PR a "listo", `git fetch && git rebase origin/main`.

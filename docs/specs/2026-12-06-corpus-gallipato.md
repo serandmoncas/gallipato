@@ -1,7 +1,10 @@
 # Diseño — Corpus de divulgación del gallipato (v1)
 
+> **Actualización (8 dic 2026):** el colaborador con quien empezó el proyecto no participará. El proyecto
+> sigue como proyecto personal de Sergio; el protocolo de `AGENTS.md` queda en genérico para colaboradores futuros.
+
 - **Fecha:** 2026-12-06
-- **Autores:** Sergio Monsalve y un colaborador (colaboración); redactado con Claude
+- **Autores:** Sergio Monsalve y un colaborador; redactado con Claude
 - **Tamaño:** L (proyecto nuevo, colaborativo)
 - **Estado:** borrador para aprobación de Sergio
 - **Colaborador:** un colaborador trabaja con Claude Code; empiezan el 2026-12-06
@@ -176,7 +179,7 @@ Sergio o de un colaborador. `CLAUDE.md` solo lo referencia.
 2. **Ramas y PR.** Nadie empuja a `main`. Cada agente trabaja en `<persona>/<tarea>` y abre un
    PR. Solo un humano fusiona.
 3. **Tareas con dueño.** `docs/backlog.md` lista tareas con ID (`GP-001`…) y dueño (`[Sergio]`,
-   `[un colaborador]`, `[agente-sergio]`, `[agente-colaborador]`, `[🌙]` para el turno nocturno). Para tomar una
+   `[Colaborador]`, `[agente-sergio]`, `[agente-colaborador]`, `[🌙]` para el turno nocturno). Para tomar una
    tarea, el agente la marca `en curso: <quién> desde <fecha>` en un commit propio antes de
    trabajar. Una tarea tomada no se toca.
 4. **Verificación por fuentes externas.** Verificar es contrastar la nota contra sus fuentes, no

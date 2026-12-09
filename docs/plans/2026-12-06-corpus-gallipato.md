@@ -64,7 +64,7 @@
   - las dos formas de nota (hecho §7.1, mito §7.4) con un ejemplo de frontmatter completo;
   - los comandos de la Tarea 3;
   - "Al empezar una sesión: lee `00-estado.md`, `docs/bitacora.md` (últimas 5 entradas) y `docs/backlog.md`".
-- Modificar: `CLAUDE.md`. Primera línea bajo el título: "**Lee [`AGENTS.md`](AGENTS.md) antes de cualquier tarea.** Es el protocolo compartido con un colaborador y sus agentes." El archivo se mantiene en ≤200 líneas.
+- Modificar: `CLAUDE.md`. Primera línea bajo el título: "**Lee [`AGENTS.md`](AGENTS.md) antes de cualquier tarea.** Es el protocolo para todos los agentes (y para colaboradores futuros)." El archivo se mantiene en ≤200 líneas.
 - Crear: `docs/backlog.md`. Una tarea por cada pendiente de la spec §11, en el mismo orden, como `GP-001`…`GP-008`, cada una con su dueño:
   - **GP-001:** `[agente-sergio]`.
   - **GP-002:** `[Sergio]` (crear y compartir la carpeta de Drive).
