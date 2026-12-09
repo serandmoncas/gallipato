@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Gallipato — animación v1.1 (esquema)</title>
+<style>
+  html,body{margin:0;background:#101a15}
+  canvas{display:block;width:100vw;max-width:540px;margin:0 auto}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Dos vistas esquemáticas:
+//  A) desde arriba: las costillas giran hacia adelante y las puntas salen por las verrugas.
+//  B) corte de la piel en una verruga: la punta empuja, rompe la piel y sale; la secreción es de la piel;
+//     al final la costilla vuelve y la piel se cierra.
+// Datos del corpus: giro hacia adelante, salida por las verrugas, sin poros (la piel se rompe cada vez),
+// el veneno es de la piel. Ilustrativo (no medido): ángulos, número de costillas, proporciones.
+// No se rotulan grados: las fuentes no coinciden en si 65° es lo que giran o el ángulo final.
+const W = 1080, H = 1920, DUR = 26;
+const ctx = document.getElementById('c').getContext('2d');
+const NARANJA = '#ff9a3c', PIEL = '#6d7a3e', PIEL_OSC = '#4b5629', HUESO = '#f1eee4',
+      FONDO = '#101a15', CARNE = '#3a2a24', SECRECION = '#f4f1e6';
+const FUENTE = '-apple-system, Helvetica Neue, Arial';
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const fase = (t, a, b) => clamp((t - a) / (b - a));
+const suave = x => x * x * (3 - 2 * x);
+const mezcla = (a, b, k) => a + (b - a) * k;
+
+// ---------- textos ----------
+function wrap(s, x, y, maxW, lh) {
+  let linea = '';
+  for (const p of s.split(' ')) {
+    const prueba = linea ? linea + ' ' + p : p;
+    if (ctx.measureText(prueba).width > maxW) { ctx.fillText(linea, x, y); y += lh; linea = p; }
+    else linea = prueba;
+  }
+  ctx.fillText(linea, x, y);
+}
+function texto(t1, t2, alpha, pv = false) {
+  if (alpha <= 0) return;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.textAlign = 'center';
+  ctx.fillStyle = '#fff'; ctx.font = `800 84px ${FUENTE}`; ctx.fillText(t1, W / 2, 1450);
+  ctx.fillStyle = '#d8e2d9'; ctx.font = `400 46px ${FUENTE}`; wrap(t2, W / 2, 1535, 920, 60);
+  if (pv) {
+    ctx.font = `700 30px ${FUENTE}`;
+    const w = ctx.measureText('POR VERIFICAR').width + 28;
+    ctx.fillStyle = NARANJA; ctx.beginPath(); ctx.roundRect(W / 2 - w / 2, 1680, w, 46, 10); ctx.fill();
+    ctx.fillStyle = FONDO; ctx.fillText('POR VERIFICAR', W / 2, 1714);
+  }
+  ctx.restore();
+}
+function encabezado(vista) {
+  ctx.save(); ctx.fillStyle = '#9fb3a6'; ctx.font = `600 32px ${FUENTE}`;
+  ctx.fillText('GALLIPATO · ESQUEMA', 60, 110);
+  ctx.fillStyle = '#7d9184'; ctx.font = `400 30px ${FUENTE}`;
+  ctx.fillText(vista + ' · no es a escala', 60, 156); ctx.restore();
+}
+
+// ---------- vista A: desde arriba ----------
+const N = 7, cx = 470, cy = 760, largo = 760, semiAncho = 140, L = 200, A0 = 18, A1 = 92;
+const xi = i => 340 + i * (780 - 340) / (N - 1);
+function punta(i, lado, ang) {
+  const r = ang * Math.PI / 180;   // ángulo desde el eje hacia la cola; al crecer apunta hacia adelante
+  return [xi(i) - Math.cos(r) * L, cy + lado * Math.sin(r) * L];
+}
+const bordeY = (x, lado) => cy + lado * semiAncho * Math.sqrt(Math.max(0, 1 - ((x - cx) / (largo / 2)) ** 2));
+
+function vistaArriba(t, alpha) {
+  if (alpha <= 0) return;
+  const rayos = suave(fase(t, 2.6, 3.6));
+  const giro = suave(fase(t, 4, 8.5));
+  const ang = A0 + (A1 - A0) * giro;
+  ctx.save();
+  // cola, tronco, cabeza
+  ctx.globalAlpha = alpha * (1 - 0.65 * rayos);
+  ctx.fillStyle = PIEL_OSC;
+  ctx.beginPath(); ctx.moveTo(cx - largo / 2 + 30, cy - 80);
+  ctx.quadraticCurveTo(cx - largo / 2 - 150, cy - 30, -40, cy + 5);
+  ctx.quadraticCurveTo(cx - largo / 2 - 150, cy + 40, cx - largo / 2 + 30, cy + 80); ctx.fill();
+  ctx.fillStyle = PIEL;
+  ctx.beginPath(); ctx.ellipse(cx, cy, largo / 2, semiAncho, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(cx + largo / 2 + 55, cy, 125, 112, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.globalAlpha = alpha; ctx.fillStyle = '#111';
+  [-58, 58].forEach(d => { ctx.beginPath(); ctx.arc(cx + largo / 2 + 105, cy + d, 15, 0, Math.PI * 2); ctx.fill(); });
+  // esqueleto
+  ctx.globalAlpha = alpha * rayos; ctx.strokeStyle = HUESO; ctx.lineCap = 'round';
+  ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(cx - largo / 2 + 20, cy); ctx.lineTo(cx + largo / 2 - 10, cy); ctx.stroke();
+  ctx.lineWidth = 11;
+  for (let i = 0; i < N; i++) for (const lado of [-1, 1]) {
+    const [x, y] = punta(i, lado, ang);
+    ctx.beginPath(); ctx.moveTo(xi(i), cy + lado * 12); ctx.lineTo(x, y); ctx.stroke();
+  }
+  // puntas que asoman: se dibujan solo fuera de la silueta del cuerpo
+  ctx.globalAlpha = alpha;
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.ellipse(cx, cy, largo / 2, semiAncho, 0, 0, Math.PI * 2);
+  ctx.clip('evenodd'); ctx.strokeStyle = HUESO; ctx.lineWidth = 11;
+  for (let i = 0; i < N; i++) for (const lado of [-1, 1]) {
+    const [x, y] = punta(i, lado, ang);
+    ctx.beginPath(); ctx.moveTo(xi(i), cy + lado * 12); ctx.lineTo(x, y); ctx.stroke();
+  }
+  ctx.restore();
+  // verrugas: donde sale la punta al final del giro
+  for (let i = 0; i < N; i++) for (const lado of [-1, 1]) {
+    const [xf] = punta(i, lado, A1), yb = bordeY(xf, lado);
+    ctx.beginPath(); ctx.arc(xf, yb, 22, 0, Math.PI * 2); ctx.fillStyle = NARANJA; ctx.fill();
+  }
+  // flecha "hacia adelante"
+  const f = rayos * fase(t, 4, 4.5) * (1 - fase(t, 9, 9.5));
+  if (f > 0) {
+    ctx.globalAlpha = alpha * f; ctx.strokeStyle = NARANJA; ctx.fillStyle = NARANJA; ctx.lineWidth = 8;
+    ctx.beginPath(); ctx.moveTo(300, 450); ctx.lineTo(700, 450); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(730, 450); ctx.lineTo(690, 425); ctx.lineTo(690, 475); ctx.fill();
+    ctx.font = `700 44px ${FUENTE}`; ctx.textAlign = 'center'; ctx.fillText('hacia la cabeza', 500, 420);
+  }
+  // marca de acercamiento sobre una verruga
+  const z = fase(t, 9.3, 10.2);
+  if (z > 0) {
+    const [xf] = punta(3, -1, A1), yb = bordeY(xf, -1);
+    ctx.globalAlpha = alpha * Math.min(1, z * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.arc(xf, yb, mezcla(90, 60, z), 0, Math.PI * 2); ctx.stroke();
+  }
+  ctx.restore();
+}
+
+// ---------- vista B: corte de la piel en una verruga ----------
+const SY = 760, GROSOR = 70, VX = 540, VR = 150;
+function domo(x, alto) {
+  const d = (x - VX) / VR;
+  return Math.abs(d) >= 1 ? 0 : alto * (1 - d * d) ** 1.5;
+}
+function vistaCorte(t, alpha) {
+  if (alpha <= 0) return;
+  const empuja = suave(fase(t, 11, 13.5));    // la punta sube y estira la piel
+  const rompe = suave(fase(t, 13.5, 14.3));   // la piel cede
+  const sale = suave(fase(t, 14.3, 15.5));    // la punta queda afuera
+  const vuelve = suave(fase(t, 21.5, 23));    // la costilla se retira
+  const cierra = suave(fase(t, 23, 25));      // la herida se cierra
+  const sec = suave(fase(t, 16, 17.5)) * (1 - suave(fase(t, 21, 22.5)));
+
+  const yIni = SY + 330, yTope = SY - 220;
+  let yp = mezcla(yIni, SY - 60, empuja);
+  yp = mezcla(yp, yTope, sale);
+  yp = mezcla(yp, yIni, vuelve);
+  const estira = (1 - rompe) * Math.max(0, (SY + GROSOR / 2) - yp) * 0.9;
+  const herida = rompe * (1 - cierra) * 46;
+  const alto = x => domo(x, 60 + estira);
+
+  ctx.save(); ctx.globalAlpha = alpha;
+  ctx.fillStyle = CARNE; ctx.fillRect(0, SY + GROSOR / 2, W, 520);
+  // costilla
+  ctx.strokeStyle = HUESO; ctx.lineCap = 'round'; ctx.lineWidth = 40;
+  ctx.beginPath(); ctx.moveTo(VX - 330, SY + 560); ctx.quadraticCurveTo(VX - 40, SY + 300, VX, yp); ctx.stroke();
+  // piel
+  function piel(desde, hasta) {
+    ctx.beginPath();
+    for (let x = desde; x <= hasta; x += 4) ctx.lineTo(x, SY - GROSOR / 2 - alto(x));
+    for (let x = hasta; x >= desde; x -= 4) ctx.lineTo(x, SY + GROSOR / 2 - alto(x) * 0.6);
+    ctx.closePath(); ctx.fill();
+  }
+  ctx.fillStyle = PIEL;
+  if (herida > 1) { piel(-10, VX - herida); piel(VX + herida, W + 10); } else piel(-10, W + 10);
+  // verruga
+  ctx.fillStyle = NARANJA;
+  const seg = (a, b) => {
+    ctx.beginPath();
+    for (let x = a; x <= b; x += 4) ctx.lineTo(x, SY - GROSOR / 2 - alto(x));
+    for (let x = b; x >= a; x -= 4) ctx.lineTo(x, SY - GROSOR / 2 - alto(x) + 26);
+    ctx.closePath(); ctx.fill();
+  };
+  if (herida > 1) { seg(VX - VR + 20, VX - herida); seg(VX + herida, VX + VR - 20); } else seg(VX - VR + 20, VX + VR - 20);
+  // bordes rotos
+  if (herida > 1) {
+    ctx.fillStyle = '#b5443a';
+    for (const s of [-1, 1]) {
+      const x = VX + s * herida;
+      ctx.beginPath(); ctx.moveTo(x, SY - GROSOR / 2 - alto(x)); ctx.lineTo(x - s * 10, SY);
+      ctx.lineTo(x, SY + GROSOR / 2 - alto(x) * 0.6); ctx.lineTo(x + s * 8, SY); ctx.closePath(); ctx.fill();
+    }
+  }
+  // punta por encima de la piel
+  if (herida > 1 && yp < SY - GROSOR / 2 - alto(VX)) {
+    ctx.strokeStyle = HUESO; ctx.lineWidth = 40; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(VX - 4, SY - GROSOR / 2 - alto(VX) + 30); ctx.lineTo(VX, yp); ctx.stroke();
+  }
+  // glándulas y secreción
+  for (const gx of [140, 250, 360, 720, 830, 940]) {
+    ctx.globalAlpha = alpha * 0.8; ctx.fillStyle = '#c9c39a';
+    ctx.beginPath(); ctx.ellipse(gx, SY, 22, 14, 0, 0, Math.PI * 2); ctx.fill();
+    if (sec > 0) {
+      ctx.globalAlpha = alpha * sec; ctx.fillStyle = SECRECION;
+      ctx.beginPath(); ctx.arc(gx, SY - GROSOR / 2 - alto(gx) - 16 * sec, 14 * sec + 4, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  // rótulos
+  ctx.globalAlpha = alpha; ctx.font = `600 36px ${FUENTE}`; ctx.textAlign = 'left';
+  ctx.fillStyle = '#c9d6cc'; ctx.fillText('piel', 60, SY - GROSOR / 2 - 20);
+  ctx.fillText('costilla', 70, SY + 470);
+  ctx.fillStyle = NARANJA; ctx.fillText('verruga', VX + VR - 10, SY - GROSOR / 2 - 90);
+  if (sec > 0) {
+    ctx.globalAlpha = alpha * sec; ctx.fillStyle = SECRECION; ctx.textAlign = 'center';
+    ctx.fillText('secreción de la piel', 250, SY - 150);
+    ctx.fillStyle = NARANJA; ctx.font = `800 96px ${FUENTE}`;
+    ctx.fillText('¿?', VX + 110, yTope + 20);
+  }
+  ctx.restore();
+}
+
+window.dibujar = function (t) {
+  ctx.fillStyle = FONDO; ctx.fillRect(0, 0, W, H);
+  const aCorte = suave(fase(t, 10, 11));
+  encabezado(aCorte > 0.5 ? 'corte de la piel en una verruga' : 'vista desde arriba');
+  vistaArriba(t, 1 - aCorte);
+  vistaCorte(t, aCorte);
+  const tramos = [
+    [0, 2.6, 'Cuando lo atrapan…', 'el gallipato tiene un truco escondido bajo la piel.'],
+    [2.6, 9.8, 'Gira las costillas', 'Las lleva hacia adelante, y las puntas apuntan a las verrugas.'],
+    [9.8, 15.8, 'Rompe su propia piel', 'No tiene agujeros: la punta la empuja, la rompe y sale por la verruga.'],
+    [15.8, 21.4, 'El veneno es de la piel', '¿La punta sale untada? Probablemente. Nadie lo ha medido.'],
+    [21.4, DUR + 1, 'Y después se cura', 'Cómo cicatriza tan bien todavía es un misterio.', true],
+  ];
+  for (const [a, b, t1, t2, pv] of tramos) {
+    if (t >= a && t < b) texto(t1, t2, fase(t, a, a + 0.4) * (1 - fase(t, b - 0.3, b)), pv);
+  }
+};
+window.DURACION = DUR;
+if (!new URLSearchParams(location.search).has('render')) {
+  const t0 = performance.now();
+  (function loop() { dibujar(((performance.now() - t0) / 1000) % DUR); requestAnimationFrame(loop); })();
+}
+</script>
+</body></html>
